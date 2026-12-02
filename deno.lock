@@ -3,12 +3,12 @@
   "specifiers": {
     "npm:@deno/kv@~0.8.4": "0.8.4",
     "npm:@hono/node-server@^1.13.7": "1.19.19_hono@4.13.18",
-    "npm:@modelcontextprotocol/sdk@^1.0.4": "1.32.2_zod@3.25.76",
+    "npm:@modelcontextprotocol/sdk@^1.0.4": "1.32.2_zod@4.6.7",
     "npm:@types/node@^22.10.2": "22.19.1",
     "npm:hono@^4.10.5": "4.13.18",
     "npm:typescript@^5.7.2": "5.9.3",
-    "npm:zod-to-json-schema@^3.24.6": "3.25.1_zod@3.25.76",
-    "npm:zod@^3.25.76": "3.25.76"
+    "npm:zod-to-json-schema@^3.24.6": "3.25.1_zod@4.6.7",
+    "npm:zod@^4.6.7": "4.6.7"
   },
   "npm": {
     "@deno/kv-darwin-arm64@0.8.4": {
@@ -46,7 +46,7 @@
         "hono"
       ]
     },
-    "@modelcontextprotocol/sdk@1.32.2_zod@3.25.76": {
+    "@modelcontextprotocol/sdk@1.32.2_zod@4.6.7": {
       "integrity": "sha512-SWsVtH/0vULSQStoZ6xxH2K09Li8fXYTMC64ZeogCdpZ3XSi1eCPOByV1OpuJxuI3OcmHhosDWYyii07tpPsLw==",
       "dependencies": [
         "@hono/node-server",
@@ -560,14 +560,14 @@
     "wrappy@1.0.2": {
       "integrity": "sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ=="
     },
-    "zod-to-json-schema@3.25.1_zod@3.25.76": {
+    "zod-to-json-schema@3.25.1_zod@4.6.7": {
       "integrity": "sha512-pM/SU9d3YAggzi6MtR4h7ruuQlqKtad8e9S0fmxcMi+ueAK5Korys/aWcV9LIIHTVbj01NdzxcnXSN+O74ZIVA==",
       "dependencies": [
         "zod"
       ]
     },
-    "zod@3.25.76": {
-      "integrity": "sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ=="
+    "zod@4.6.7": {
+      "integrity": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg=="
     }
   },
   "workspace": {
@@ -580,7 +580,7 @@
         "npm:hono@^4.10.5",
         "npm:typescript@^5.7.2",
         "npm:zod-to-json-schema@^3.24.6",
-        "npm:zod@^3.25.76"
+        "npm:zod@^4.6.7"
       ]
     }
   }
