@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Mondays 15:00 UTC. Dependabot can't read deno.lock, so this weekly run
+    # is what catches new advisories here (E-018, E-035 in the error log).
+    - cron: "0 15 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Install (lockfile must match)
+        run: deno install --allow-scripts --frozen
+
+      - name: Lint
+        run: deno lint
+
+      # Lists every advisory, then fails on high or critical so GitHub emails Riley.
+      - name: Dependency audit
+        run: |
+          deno audit || true
+          deno audit --level=high
